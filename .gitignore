@@ -1,0 +1,4 @@
+*.pyc
+
+video_test/
+video_test_output/
